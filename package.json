@@ -1,0 +1,10 @@
+{
+  "name": "huma",
+  "version": "1.0.0",
+  "description": "HUMA — Learn Everyday AI in 5 Minutes a Day",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
