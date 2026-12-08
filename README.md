@@ -1,6 +1,6 @@
 # HUMA — Learn Everyday AI in 5 Minutes a Day
 
-**HUMA** is a friendly, jargon-free AI learning PWA ("Duolingo for everyday AI") built for students, working professionals, and curious beginners, guided by **Humi**.
+**HUMA** is a friendly, jargon-free AI learning PWA built for students, working professionals, and curious beginners, guided by **Humi**.
 
 ## Highlights
 
